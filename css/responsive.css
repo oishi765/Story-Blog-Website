@@ -1,0 +1,77 @@
+/* ===== Tablet (768px) ===== */
+@media screen and (max-width: 768px){
+
+    nav{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero{
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .hero-content,
+    .hero-image{
+        width: 100%;
+    }
+
+    .blog-container{
+        grid-template-columns: 1fr;
+    }
+
+    .card{
+        width: 100%;
+    }
+
+    footer{
+        padding: 15px;
+    }
+}
+
+
+/* ===== Mobile (480px) ===== */
+@media screen and (max-width: 480px){
+
+    html{
+        font-size: 14px;
+    }
+
+    h1{
+        font-size: 2rem;
+    }
+
+    h2{
+        font-size: 1.5rem;
+    }
+
+    .container{
+        width: 95%;
+        margin: auto;
+    }
+
+    .btn{
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    img{
+        max-width: 100%;
+        height: auto;
+    }
+
+    footer h4{
+        font-size: 1.4rem;
+    }
+
+    footer p{
+        font-size: 0.9rem;
+    }
+}

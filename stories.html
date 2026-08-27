@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Famous Stories</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#0f172a,#1e293b,#334155);
+}
+
+.container{
+    width:90%;
+    max-width:1400px;
+    margin:auto;
+    padding:50px 0;
+}
+
+.home-btn{
+    display:inline-block;
+    padding:12px 24px;
+    background:rgba(255,255,255,.1);
+    border:1px solid rgba(255,255,255,.2);
+    color:white;
+    text-decoration:none;
+    border-radius:12px;
+    backdrop-filter:blur(10px);
+    transition:.3s;
+    margin-bottom:40px;
+}
+
+.home-btn:hover{
+    background:#f59e0b;
+    transform:translateY(-3px);
+}
+
+.title{
+    text-align:center;
+    color:white;
+    font-size:4rem;
+    font-weight:800;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#cbd5e1;
+    font-size:18px;
+    margin-bottom:60px;
+}
+
+.story-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:35px;
+}
+
+.story-card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:25px;
+    overflow:hidden;
+    text-decoration:none;
+    transition:.4s;
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+}
+
+.story-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 25px 60px rgba(0,0,0,.5);
+}
+
+.story-image{
+    overflow:hidden;
+}
+
+.story-image img{
+    width:100%;
+    height:380px;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.story-card:hover img{
+    transform:scale(1.08);
+}
+
+.story-content{
+    padding:28px;
+}
+
+.story-tag{
+    display:inline-block;
+    background:linear-gradient(135deg,#f59e0b,#f97316);
+    color:white;
+    padding:8px 16px;
+    border-radius:50px;
+    font-size:13px;
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+.story-content h2{
+    color:white;
+    margin-bottom:15px;
+    font-size:1.9rem;
+}
+
+.story-content p{
+    color:#cbd5e1;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.read-btn{
+    display:inline-block;
+    padding:12px 22px;
+    background:white;
+    color:#0f172a;
+    border-radius:12px;
+    font-weight:600;
+}
+
+.story-card:hover .read-btn{
+    background:#f59e0b;
+    color:white;
+}
+
+.footer{
+    text-align:center;
+    color:#94a3b8;
+    margin-top:80px;
+    padding-top:25px;
+    border-top:1px solid rgba(255,255,255,.1);
+}
+
+@media(max-width:768px){
+
+.title{
+    font-size:2.5rem;
+}
+
+.subtitle{
+    font-size:15px;
+}
+
+.story-image img{
+    height:280px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<a href="index.html" class="home-btn">
+    ← Back to Home
+</a>
+
+<h1 class="title">📚 Famous Stories</h1>
+
+<p class="subtitle">
+Explore timeless classics that inspire love, hope, friendship and kindness.
+</p>
+
+<div class="story-grid">
+
+<a href="giftofMagi.html" class="story-card">
+
+<div class="story-image">
+<img src="images/story1.jpg" alt="The Gift of the Magi">
+</div>
+
+<div class="story-content">
+
+<span class="story-tag">O. Henry</span>
+
+<h2>The Gift of the Magi</h2>
+
+<p>
+A heartwarming story of love, sacrifice and the true meaning of giving.
+</p>
+
+<span class="read-btn">
+Read Story →
+</span>
+
+</div>
+
+</a>
+
+<a href="lastleaf.html" class="story-card">
+
+<div class="story-image">
+<img src="images/story2.jpg" alt="The Last Leaf">
+</div>
+
+<div class="story-content">
+
+<span class="story-tag">O. Henry</span>
+
+<h2>The Last Leaf</h2>
+
+<p>
+A touching tale of friendship, hope and a masterpiece that saved a life.
+</p>
+
+<span class="read-btn">
+Read Story →
+</span>
+
+</div>
+
+</a>
+
+<a href="happyPrince.html" class="story-card">
+
+<div class="story-image">
+<img src="images/gallery1.png" alt="The Happy Prince">
+</div>
+
+<div class="story-content">
+
+<span class="story-tag">Oscar Wilde</span>
+
+<h2>The Happy Prince</h2>
+
+<p>
+A beautiful fairy tale about compassion, generosity and selfless love.
+</p>
+
+<span class="read-btn">
+Read Story →
+</span>
+
+</div>
+
+</a>
+
+</div>
+
+<div class="footer">
+Classic Story Blog • BUP ICT Project 2026
+</div>
+
+</div>
+
+</body>
+</html>

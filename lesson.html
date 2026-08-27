@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lessons Learned</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.88),rgba(0,0,0,.88)),
+    url("images/library.jpg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.container{
+    width:90%;
+    max-width:1400px;
+    margin:auto;
+    padding:80px 0;
+}
+
+.title{
+    text-align:center;
+    color:#fbbf24;
+    font-size:4rem;
+    font-weight:800;
+    margin-bottom:15px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#d1d5db;
+    font-size:18px;
+    margin-bottom:60px;
+}
+
+.lesson-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:35px;
+}
+
+.lesson-card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:25px;
+    padding:35px;
+    transition:.4s;
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+}
+
+.lesson-card:hover{
+    transform:translateY(-10px);
+    border-color:#fbbf24;
+    box-shadow:0 20px 50px rgba(0,0,0,.5);
+}
+
+.lesson-card h2{
+    color:#fbbf24;
+    margin-bottom:20px;
+    font-size:2rem;
+}
+
+.story-desc{
+    color:#d1d5db;
+    line-height:1.8;
+    margin-bottom:20px;
+    text-align:justify;
+}
+
+.lesson-card ul{
+    list-style:none;
+    margin-bottom:20px;
+}
+
+.lesson-card ul li{
+    color:white;
+    padding:12px 0;
+    border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.lesson-card ul li:last-child{
+    border:none;
+}
+
+.moral-box{
+    background:rgba(251,191,36,.12);
+    border-left:4px solid #fbbf24;
+    padding:15px;
+    border-radius:10px;
+    margin-top:15px;
+}
+
+.moral-box h3{
+    color:#fbbf24;
+    margin-bottom:10px;
+}
+
+.moral-box p{
+    color:#e5e7eb;
+    line-height:1.7;
+}
+
+.info-section{
+    margin-top:70px;
+    background:rgba(255,255,255,.08);
+    border-radius:25px;
+    padding:45px;
+}
+
+.info-section h2{
+    color:#fbbf24;
+    text-align:center;
+    margin-bottom:25px;
+    font-size:2.5rem;
+}
+
+.info-section p{
+    color:#d1d5db;
+    line-height:1.9;
+    text-align:justify;
+    margin-bottom:15px;
+}
+
+.highlight{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    margin-top:40px;
+}
+
+.highlight-box{
+    background:rgba(255,255,255,.06);
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.highlight-box h3{
+    color:#fbbf24;
+    margin-bottom:10px;
+}
+
+.highlight-box p{
+    color:#d1d5db;
+}
+
+.home-btn{
+    display:block;
+    width:260px;
+    margin:50px auto 0;
+    text-align:center;
+    text-decoration:none;
+    padding:16px;
+    background:#fbbf24;
+    color:black;
+    border-radius:15px;
+    font-weight:700;
+    transition:.3s;
+}
+
+.home-btn:hover{
+    background:white;
+    transform:translateY(-5px);
+}
+
+.footer{
+    text-align:center;
+    color:#9ca3af;
+    margin-top:50px;
+    font-size:15px;
+}
+
+@media(max-width:768px){
+
+.title{
+    font-size:2.5rem;
+}
+
+.lesson-card h2{
+    font-size:1.5rem;
+}
+
+.info-section h2{
+    font-size:2rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1 class="title">📚 Lessons Learned</h1>
+
+<p class="subtitle">
+Important life lessons and moral values learned from famous classic stories.
+</p>
+
+<div class="lesson-grid">
+
+<div class="lesson-card">
+
+<h2>🎁 The Gift of the Magi</h2>
+
+<p class="story-desc">
+The story follows Jim and Della, a poor but loving couple who sacrifice
+their most valuable possessions to buy Christmas gifts for each other.
+Their actions reveal the depth of their love and devotion.
+</p>
+
+<ul>
+<li>❤️ True Love and Devotion</li>
+<li>🎁 Sacrifice for Loved Ones</li>
+<li>🤝 Selflessness</li>
+<li>💖 Giving Is More Valuable Than Receiving</li>
+</ul>
+
+<div class="moral-box">
+<h3>Moral Lesson</h3>
+<p>
+Real love is not measured by money or expensive gifts. Genuine love
+requires sacrifice, understanding, and care for others.
+</p>
+</div>
+
+</div>
+
+<div class="lesson-card">
+
+<h2>🍃 The Last Leaf</h2>
+
+<p class="story-desc">
+Johnsy loses hope while suffering from illness and believes she will die
+when the last leaf falls. Behrman, an elderly artist, paints a leaf that
+restores her hope and saves her life.
+</p>
+
+<ul>
+<li>🌟 Never Lose Hope</li>
+<li>🤝 Importance of Friendship</li>
+<li>💪 Courage During Difficult Times</li>
+<li>🎨 Art Can Change Lives</li>
+</ul>
+
+<div class="moral-box">
+<h3>Moral Lesson</h3>
+<p>
+Hope is one of the strongest forces in life. Encouragement and friendship
+can help people overcome even the darkest moments.
+</p>
+</div>
+
+</div>
+
+<div class="lesson-card">
+
+<h2>👑 The Happy Prince</h2>
+
+<p class="story-desc">
+The Happy Prince and a swallow work together to help poor and suffering
+people. Through kindness and sacrifice, they bring happiness to many lives.
+</p>
+
+<ul>
+<li>❤️ Kindness and Compassion</li>
+<li>🎁 Generosity</li>
+<li>🌍 Helping Others</li>
+<li>✨ Service Brings True Happiness</li>
+</ul>
+
+<div class="moral-box">
+<h3>Moral Lesson</h3>
+<p>
+True happiness comes from helping others. Kindness and generosity make
+society better and strengthen human relationships.
+</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="info-section">
+
+<h2>📖 Why Read Classic Stories?</h2>
+
+<p>
+Classic stories continue to inspire readers because they contain timeless
+messages about human emotions, relationships, and values. They help us
+understand love, hope, friendship, sacrifice, kindness, and courage.
+</p>
+
+<p>
+Reading classic literature improves vocabulary, critical thinking,
+imagination, and communication skills. These stories also help readers
+develop empathy by allowing them to understand the experiences and
+emotions of different characters.
+</p>
+
+<p>
+Although these stories were written many years ago, their lessons remain
+relevant today and continue to guide people in their personal and social lives.
+</p>
+
+<div class="highlight">
+
+<div class="highlight-box">
+<h3>💡 Critical Thinking</h3>
+<p>Understand deeper meanings and moral values.</p>
+</div>
+
+<div class="highlight-box">
+<h3>❤️ Empathy</h3>
+<p>Learn to understand and care about others.</p>
+</div>
+
+<div class="highlight-box">
+<h3>🌍 Life Skills</h3>
+<p>Apply important lessons in everyday situations.</p>
+</div>
+
+<div class="highlight-box">
+<h3>📚 Better Reading</h3>
+<p>Improve vocabulary and language proficiency.</p>
+</div>
+
+</div>
+
+</div>
+
+<a href="index.html" class="home-btn">
+🏠 Back To Home
+</a>
+
+<div class="footer">
+Classic Story Blog • Web Technologies Course Project • BUP ICT 2026
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Famous Authors</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b,#334155);
+    min-height:100vh;
+    padding:60px 20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.title{
+    text-align:center;
+    color:white;
+    margin-bottom:60px;
+}
+
+.title h1{
+    font-size:3.5rem;
+    margin-bottom:10px;
+}
+
+.title p{
+    color:#cbd5e1;
+    font-size:18px;
+}
+
+.author-grid{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.author-card{
+    width:500px;
+
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:25px;
+    overflow:hidden;
+
+    transition:.4s;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+}
+
+.author-card:hover{
+    transform:translateY(-12px);
+}
+
+.author-card img{
+    width:100%;
+    height:420px;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.author-card:hover img{
+    transform:scale(1.05);
+}
+
+.card-content{
+    padding:30px;
+    text-align:center;
+    color:white;
+}
+
+.badge{
+    display:inline-block;
+    padding:8px 18px;
+    border-radius:50px;
+    margin-bottom:15px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.orange{
+    background:linear-gradient(135deg,#f59e0b,#ea580c);
+}
+
+.blue{
+    background:linear-gradient(135deg,#3b82f6,#2563eb);
+}
+
+.card-content h2{
+    margin-bottom:15px;
+    font-size:2rem;
+}
+
+.card-content p{
+    color:#e2e8f0;
+    line-height:1.9;
+}
+
+.quote{
+    margin-top:60px;
+    text-align:center;
+
+    background:rgba(255,255,255,.08);
+
+    padding:35px;
+    border-radius:20px;
+
+    color:white;
+    font-size:22px;
+    font-style:italic;
+}
+
+.home-btn{
+    display:block;
+    width:max-content;
+
+    margin:50px auto 0;
+
+    padding:14px 30px;
+
+    background:white;
+    color:#111827;
+
+    text-decoration:none;
+    border-radius:12px;
+
+    font-weight:600;
+    transition:.3s;
+}
+
+.home-btn:hover{
+    transform:translateY(-4px);
+}
+
+@media(max-width:768px){
+
+.title h1{
+    font-size:2.4rem;
+}
+
+.author-card{
+    width:100%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="title">
+
+<h1>✍ Famous Authors</h1>
+
+<p>
+Meet the brilliant minds behind these timeless stories.
+</p>
+
+</div>
+
+<div class="author-grid">
+
+<div class="author-card">
+
+<img src="images/author1.jpg" alt="O Henry">
+
+<div class="card-content">
+
+<span class="badge orange">American Writer</span>
+
+<h2>O. Henry</h2>
+
+<p>
+O. Henry was one of America's most famous short story writers.
+He is best known for The Gift of the Magi and The Last Leaf.
+His stories are admired for their emotional endings,
+unexpected twists and powerful life lessons.
+</p>
+
+</div>
+
+</div>
+
+<div class="author-card">
+
+<img src="images/author2.jpg" alt="Oscar Wilde">
+
+<div class="card-content">
+
+<span class="badge blue">Irish Poet & Playwright</span>
+
+<h2>Oscar Wilde</h2>
+
+<p>
+Oscar Wilde was a renowned Irish writer,
+poet and playwright. His famous story
+The Happy Prince continues to inspire readers
+through its message of kindness, sacrifice
+and compassion.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="quote">
+
+“Great stories live forever because great writers
+understand the human heart.”
+
+</div>
+
+<a href="index.html" class="home-btn">
+← Back to Home
+</a>
+
+</div>
+
+</body>
+</html>
